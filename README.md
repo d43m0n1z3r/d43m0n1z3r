@@ -1,247 +1,287 @@
 <div align="center">
 
-<!-- Typing SVG Header -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2800&pause=800&color=00E5FF&center=true&vcenter=true&width=640&lines=%3E+init+--profile+d43m0n1z3r;whoami+--alias+daemon;mode%3A+GAME+%7C+WEB+%7C+APP+%7C+CYBER;status%3A+%F0%9F%9F%A1+ONLINE+%2F%2F+daemonic;clearance%3A+self--hosted" alt="Typing SVG" />
-</a>
-
-<p>
-  <img src="https://img.shields.io/badge/MODE-GAME_%7C_WEB_%7C_APP_%7C_CYBER-00E5FF?style=for-the-badge&logo=gnubash&logoColor=black" alt="Mode" />
-  <img src="https://img.shields.io/badge/CLEARANCE-SELF--HOSTED-FF2A6D?style=for-the-badge&logo=gnubash&logoColor=white" alt="Clearance" />
-  <img src="https://img.shields.io/badge/UPLINK-th3d43m0n1z3r-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Main account" />
-</p>
-
-<h1>⚡ OPERATOR TERMINAL ⚡</h1>
+<img src="assets/hero.svg" alt="d43m0n1z3r — daemon arcade, pixel-art arcade cabinet with a purple daemon mascot" width="100%" />
 
 </div>
 
-<table align="center" style="border-collapse: collapse; font-family: monospace; background: #0d1117; border: 1px solid #00E5FF; color: #c9d1d9;">
-  <tr style="border-bottom: 1px solid #00E5FF;">
-    <td style="padding: 8px 12px; border-right: 1px solid #00E5FF; color: #00E5FF;">┌</td>
-    <td style="padding: 8px 12px; color: #00E5FF;">──────────────────────────────────────────────────────────┐</td>
-  </tr>
-  <tr>
-    <td style="padding: 4px 12px; border-right: 1px solid #00E5FF; color: #00E5FF;">│</td>
-    <td style="padding: 4px 12px;"><span style="color: #FF2A6D;">d43m0n1z3r</span> <span style="color: #8B949E;">·</span> <span style="color: #C9D1D9;">daemonized</span> <span style="color: #8B949E;">·</span> <span style="color: #00E5FF;">v2.0.0-nightly</span></td>
-  </tr>
-  <tr>
-    <td style="padding: 4px 12px; border-right: 1px solid #00E5FF; color: #00E5FF;">│</td>
-    <td style="padding: 4px 12px;"><span style="color: #8B949E;">role     :</span> <span style="color: #C9D1D9;">game · web · app · cybersecurity operator</span></td>
-  </tr>
-  <tr>
-    <td style="padding: 4px 12px; border-right: 1px solid #00E5FF; color: #00E5FF;">│</td>
-    <td style="padding: 4px 12px;"><span style="color: #8B949E;">stack    :</span> <span style="color: #C9D1D9;">python · typescript · linux internals</span></td>
-  </tr>
-  <tr>
-    <td style="padding: 4px 12px; border-right: 1px solid #00E5FF; color: #00E5FF;">│</td>
-    <td style="padding: 4px 12px;"><span style="color: #8B949E;">flagship :</span> <span style="color: #FF2A6D;">bconn</span> <span style="color: #8B949E;">— bluetooth companion for linux desktops</span></td>
-  </tr>
-  <tr>
-    <td style="padding: 4px 12px; border-right: 1px solid #00E5FF; color: #00E5FF;">│</td>
-    <td style="padding: 4px 12px;"><span style="color: #8B949E;">uplink   :</span> <span style="color: #00E5FF;">@th3d43m0n1z3r</span> <span style="color: #8B949E;">·</span> <span style="color: #C9D1D9;">portfolio · x · this terminal</span></td>
-  </tr>
-  <tr style="border-top: 1px solid #00E5FF;">
-    <td style="padding: 8px 12px; border-right: 1px solid #00E5FF; color: #00E5FF;">└</td>
-    <td style="padding: 8px 12px; color: #00E5FF;">──────────────────────────────────────────────────────────┘</td>
-  </tr>
-</table>
+<div id="player-1" align="center">
+<img src="assets/boot.svg" alt="Animated CRT boot screen: whoami Danilo Merdegia Jr., alias d43m0n1z3r, 6+ years in code and 3 years solo, Kali Linux + WSL2, full-stack / UI-UX / Linux / AI, online and shipping tools." width="100%" />
+<br/><br/>
+<a href="https://d43m0n1z3r.github.io/d43m0n1z3r/"><img src="https://img.shields.io/badge/▶_PLAY_DAEMON_ARCADE-FF2A6D?style=for-the-badge&logo=html5&logoColor=white" alt="Play Daemon Arcade — the playable HTML5 game" /></a> &nbsp; <a href="https://d43m0n1z3r.github.io/d43m0n1z3r/"><img src="https://img.shields.io/badge/insert_coin-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Insert coin" /></a>
+</div>
+
+## `> INSERT COIN_` — player 1
+
+Hey, I'm **Danilo Merdegia Jr.** — **d43m0n1z3r** around these parts. I'm a full-stack web developer and UI/UX designer who fell down the Linux rabbit hole and stayed. Six years in code, three of them shipping solo, and these days I'm happiest building tools that live in the terminal, talk to system daemons, and hand you the fix instead of the error message.
+
+This page is my arcade cabinet: the machines I'm proudest of, running live. Pick a stage, poke around, break something (the repos have tests) — then [press start on the playable arcade](https://d43m0n1z3r.github.io/d43m0n1z3r/), a real HTML5 mini-game I built just for this page.
+
+**Uplink:** [X / Twitter](https://x.com/d43m0n1z3r) · [Portfolio](https://danilome.vercel.app) · [Main account](https://github.com/th3d43m0n1z3r) · [Email](mailto:danilomerdegia62@gmail.com)
+
+<details id="stage-select">
+<summary>🎮 <b>PRESS START</b> — open stage select & how to play</summary>
+
+| Slot | Cartridge | What you're walking into | Jump |
+|---:|---|---|---|
+| **01** | **bconn** `★ flagship` | Bluetooth, but make it one click | [▶ Play](#stage-bconn) |
+| **02** | **kestrel** | The local AI fleet command center | [▶ Play](#stage-kestrel) |
+| **03** | **sethop** | openhop installer + terminal dashboard | [▶ Play](#stage-sethop) |
+| **★** | **engineering-manual** | An operating system for shipping software with AI agents | [▶ Bonus](#stage-bonus) |
+| **???** | **SECRET STAGE** | One coin. Three endings. And a real playable game. | [▶ Playable!](https://d43m0n1z3r.github.io/d43m0n1z3r/) · [Details](#secret-stage) |
+
+**How to play:** click a stage to expand or collapse it. Open a branch in the secret stage to unlock an ending. Then [open the real arcade](https://d43m0n1z3r.github.io/d43m0n1z3r/) — keyboard on desktop, touch controls on mobile, Konami code included.
+
+</details>
+
+---
+
+## `> SELECT STAGE_` — running processes
+
+<details open id="stage-bconn">
+<summary><b>STAGE 01 · bconn</b> — Bluetooth, but make it one click · <code>★ FLAGSHIP</code></summary>
 
 <div align="center">
-
-<details>
-<summary>📟 <b>MISSION BRIEFING</b> — click to decrypt</summary>
-
-<pre><code>
-  d43m0n1z3r@ops:~$ uptime --human
-  session   : 6+ years in code | kali linux / wsl2 native
-  doctrine  : cli-first. gui-optional. zero-fluff diagnostics.
-  targets   : desktop utilities · web apps · game tooling · security research
-
-  d43m0n1z3r@ops:~$ cat /etc/motd
-  "the daemon doesn't sleep. it queues."
-
-  d43m0n1z3r@ops:~$ ./contact.sh --verify
-  ✔ uplink to main account ......... th3d43m0n1z3r
-  ✔ broadcast frequency ............ @d43m0n1z3r on X
-  ✔ home node ...................... danilome.vercel.app
-</code></pre>
-
-</details>
-
+  <img src="assets/stage-bconn.svg" alt="Pixel-art Bluetooth rune" width="88" />
 </div>
 
----
+**A tray-first Bluetooth companion for Linux.** BConn turns the `bluetoothctl` ritual into a one-click connect. Built for Kali Linux + XFCE, expected to work on any BlueZ + GTK 3 desktop.
 
-### 📡 `d43m0n1z3r@ops:~$ ./telemetry.sh --live`
+- **One-click everything:** scan, pair, trust, connect — one verified transaction with a real BlueZ pairing agent (confirmation, passkey, PIN, display, authorization).
+- **Stays connected:** opt-in auto-reconnect daemon (`systemd --user`) with exponential backoff that respects manual disconnects.
+- **Audio that follows:** finds the matching PipeWire sink by Bluetooth MAC and makes it the default output.
+- **Fixes, not error codes:** `bconn doctor` checks the service, rfkill, adapter, audio stack, tray and GUI deps, then prints the exact fix command instead of `org.bluez.Error.Failed`.
+- **Tray, CLI, file transfer:** GTK 3 tray menu with battery and a filterable scan window, scriptable commands, OBEX `bconn send`.
 
-<div align="center">
-
-<a href="https://github.com/d43m0n1z3r?tab=followers">
-  <img src="https://github-readme-stats.vercel.app/api?username=d43m0n1z3r&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00E5FF&icon_color=00E5FF&text_color=c9d1d9&border_color=30363d" height="165" alt="GitHub Stats" />
-</a>
-<a href="https://github.com/d43m0n1z3r?tab=repositories">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=d43m0n1z3r&layout=compact&hide_border=true&bg_color=0d1117&title_color=00E5FF&text_color=c9d1d9&border_color=30363d" height="165" alt="Top Languages" />
-</a>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=d43m0n1z3r&theme=tokyo-night&hide_border=true&area=true&area_color=00E5FF&line=FF2A6D&point=00E5FF" width="100%" alt="Activity Graph" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=d43m0n1z3r&theme=tokyonight&hide_border=true&background=0D1117&stroke=00E5FF&ring=FF2A6D&fire=FF2A6D&currentsnake=00E5FF&snake=00E5FF" height="180" alt="Streak Stats" />
-
-</div>
-
----
-
-### 🧬 `d43m0n1z3r@ops:~$ ./scan_facilities.sh`
-
-<details open>
-<summary><b>🎮 GAME OPS</b> — engines, tools & interactive builds</summary>
-
-[![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)](https://godotengine.org)
-[![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)](https://www.lua.org)
-[![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
-
-</details>
-
-<details>
-<summary><b>🌐 WEB OPS</b> — frontends, backends & everything served</summary>
-
-[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
-[![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-
-</details>
-
-<details>
-<summary><b>📱 APP OPS</b> — desktop, mobile & tray-native utilities</summary>
-
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://kernel.org)
-[![GTK](https://img.shields.io/badge/GTK-4A90D9?style=for-the-badge&logo=gnome&logoColor=white)](https://www.gtk.org)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![BlueZ](https://img.shields.io/badge/BlueZ-003399?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.bluez.org)
-[![PipeWire](https://img.shields.io/badge/PipeWire-22A2B3?style=for-the-badge&logo=pipewire&logoColor=white)](https://pipewire.org)
-[![systemd](https://img.shields.io/badge/systemd-FC521F?style=for-the-badge&logo=systemd&logoColor=white)](https://systemd.io)
-
-</details>
-
-<details>
-<summary><b>🛡️ CYBER OPS</b> — tooling, research & defensive craft</summary>
-
-[![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)](https://www.wireshark.org)
-[![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org)
-[![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF8000?style=for-the-badge&logo=burpsuite&logoColor=black)](https://portswigger.net/burp)
-
-</details>
-
----
-
-### 🚀 `d43m0n1z3r@ops:~$ ./deploy --flagship`
-
-<details open>
-<summary><b>📡 bconn</b> — bluetooth companion for linux desktops <code>★ flagship op</code></summary>
-
-A tray-first Bluetooth companion: one-click connect, auto-reconnect,
-PipeWire-aware audio routing, and diagnostics that tell you the fix —
-not just `org.bluez.Error.Failed`.
+**Stack:** `Python` · `GTK 3` · `BlueZ` · `D-Bus` · `PipeWire` · `systemd --user`  
+**License:** MIT
 
 ```bash
-git clone https://github.com/d43m0n1z3r/bconn && cd bconn
-pip install -e . && bconn doctor
+curl -fsSL https://raw.githubusercontent.com/d43m0n1z3r/bconn/main/install.sh | sudo bash
+bconn doctor
 ```
 
-**Stack:** `python` `dbus-next` `pydbus` `gi/gtk3` `pipewire` `systemd --user`
+[![Open bconn](https://img.shields.io/badge/GitHub-d43m0n1z3r%2Fbconn-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d43m0n1z3r/bconn)
 
-[![Repo](https://img.shields.io/badge/GitHub-d43m0n1z3r%2Fbconn-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d43m0n1z3r/bconn)
-[![License: MIT](https://img.shields.io/badge/License-MIT-FF2A6D?style=for-the-badge)](https://github.com/d43m0n1z3r/bconn/blob/main/LICENSE)
+<sub>[↑ Back to stage select](#stage-select)</sub>
 
 </details>
 
-<details>
-<summary><b>🗂️ CLASSIFIED DOSSIER</b> — classified ops & experiments</summary>
+<details open id="stage-kestrel">
+<summary><b>STAGE 02 · kestrel</b> — the local AI fleet command center</summary>
 
-| op | domain | status |
+<div align="center">
+  <img src="assets/stage-kestrel.svg" alt="Pixel-art kestrel" width="88" />
+</div>
+
+**`htop` · `nvtop` · `ncdu` · `docker` — for every model on your machine.** Kestrel pulls Ollama, llama.cpp, LM Studio, vLLM, SGLang, Hugging Face caches and loose GGUF folders into one live terminal dashboard and one scriptable CLI.
+
+- **Live TUI:** VRAM and disk gauges, model table, storage, servers and logs — with full mouse support.
+- **Fit calculator:** KV-cache math and memory-bound tok/s estimates before you load a model.
+- **Disk truth:** header-only parsing of GGUF, safetensors, MLX and ONNX — content-hashed, deduped, weights never loaded.
+- **Fleet control + hub:** load, unload and free models; start, stop and restart servers; browse ollama.com and Hugging Face and score every tag against your machine.
+- **No surprise daemons:** core commands are stateless and offline-first, the background collector is opt-in. 243 tests, 7.4 MB stripped binary.
+
+**Stack:** `Rust` · optional `SQLite` daemon + `axum` proxy  
+**License:** MIT
+
+```bash
+curl --proto '=https' --tlsv1.2 -fsSL \
+  https://raw.githubusercontent.com/d43m0n1z3r/kestrel/main/install.sh | sh
+kestrel top
+```
+
+[![Open kestrel](https://img.shields.io/badge/GitHub-d43m0n1z3r%2Fkestrel-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d43m0n1z3r/kestrel)
+
+<sub>[↑ Back to stage select](#stage-select)</sub>
+
+</details>
+
+<details open id="stage-sethop">
+<summary><b>STAGE 03 · sethop</b> — openhop, from install to launch</summary>
+
+<div align="center">
+  <img src="assets/stage-sethop.svg" alt="Pixel-art terminal with mode lanes" width="88" />
+</div>
+
+**Cross-platform installer, mode switcher, and interactive terminal dashboard for [openhop](https://openhop.cfd).** One command wires up the WARP tunnel, services and shells; one TUI keeps an eye on all of it.
+
+- **Linux, macOS, Windows:** Bash and PowerShell installers that set up the WARP link, lane shim, `guard` / `keeper` / `warp-svc` services and the dashboard.
+- **Mouse + keys TUI:** live WARP status, latency and egress, service health, rotation and quota-hit telemetry, activity log — hop, doctor, toggle, connect or disconnect without leaving the terminal.
+- **Mode switching:** `unlimited` lane shim, or `--account` mode when you don't want routing.
+- **Quick keys:** `[h]` Hop · `[d]` Doctor · `[t]` Toggle · `[c]` Connect · `[s]` Disconnect.
+
+**Stack:** `Python 3` · `Bash` · `PowerShell` · `Cloudflare WARP`  
+**License:** MIT
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/d43m0n1z3r/sethop/main/installers/install.sh | bash
+```
+
+[![Open sethop](https://img.shields.io/badge/GitHub-d43m0n1z3r%2Fsethop-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d43m0n1z3r/sethop)
+
+<sub>[↑ Back to stage select](#stage-select)</sub>
+
+</details>
+
+<details id="stage-bonus">
+<summary><b>BONUS STAGE · engineering-manual</b> — an operating system for shipping software with AI agents</summary>
+
+<div align="center">
+  <img src="assets/stage-bonus.svg" alt="Pixel-art manual with a check mark" width="88" />
+</div>
+
+**Process, not vibes.** An operational SOP for AI agents and human engineers that design, build, secure, test, deploy, and operate software.
+
+- 11 SDLC phases, 111 atomic task cards, 13 permission-scoped agent roles.
+- Mandatory quality gates G0–G10, with evidence as the only currency of completion.
+- Security embedded in every phase; offensive testing requires written authorization and a signed Rules of Engagement.
+- When Graphify is configured, agents refresh the knowledge graph alongside the ledger.
+
+**Stack:** `Markdown` · `Python scripts` · `JSON task registry`  
+**License:** MIT
+
+[![Open engineering-manual](https://img.shields.io/badge/GitHub-d43m0n1z3r%2Fengineering--manual-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/d43m0n1z3r/engineering-manual)
+
+<sub>[↑ Back to stage select](#stage-select)</sub>
+
+</details>
+
+---
+
+## `> POWER-UPS_` — the loadout
+
+| Area | Loadout |
+|---|---|
+| **Languages** | Python · TypeScript · Rust · C · C# · Bash · PowerShell |
+| **Systems** | Kali Linux + WSL2 · GTK 3 · BlueZ · D-Bus · PipeWire · systemd · Docker |
+| **Web & design** | React · Next.js · Node.js · FastAPI · Tailwind CSS · UI/UX design |
+| **Local AI** | Ollama · llama.cpp · LM Studio · vLLM · SGLang · Hugging Face · Transformers.js · WebGPU/WASM |
+
+---
+
+## `> PLAYER 2_` — web experiments on `@th3d43m0n1z3r`
+
+My main account holds the web and design side of the arcade:
+
+| Stage | Build | What it does | Play |
+|---|---|---|---|
+| [`isol8`](https://github.com/th3d43m0n1z3r/isol8) | In-browser ML foreground extraction | 100% client-side background removal with Transformers.js, WebGPU with WASM fallbacks, plus eraser, restore brush and magic-wand canvas tools | [▶ Live](https://isol8.vercel.app) |
+| [`klip`](https://github.com/th3d43m0n1z3r/klip) | AI background remover | Browser-only removal with ISNet, original/processed comparison slider, transparent PNG or white JPEG export and optional 4K upscale | [▶ Live](https://klip-v1.vercel.app) |
+| [`textura`](https://github.com/th3d43m0n1z3r/textura) | Image → text art | Turns photos into typographic portraits with live progress, custom text and fonts, zoom and pan | [▶ Live](https://textura-org.vercel.app/) |
+| [`basic-unix-shell`](https://github.com/th3d43m0n1z3r/basic-unix-shell) | Unix shell in C | `fork`/`execvp`, pipes, I/O redirection, background jobs and built-ins, refactored into modules | [▶ Code](https://github.com/th3d43m0n1z3r/basic-unix-shell) |
+
+**Full arsenal →** [github.com/th3d43m0n1z3r](https://github.com/th3d43m0n1z3r)
+
+---
+
+## `> CONTINUE?_` — uplink
+
+<div align="center">
+
+[![X / Twitter](https://img.shields.io/badge/X-@d43m0n1z3r-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/d43m0n1z3r) [![Portfolio](https://img.shields.io/badge/Portfolio-danilome.vercel.app-00E5FF?style=for-the-badge&logo=vercel&logoColor=white)](https://danilome.vercel.app) [![Main Account](https://img.shields.io/badge/Main_Account-@th3d43m0n1z3r-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/th3d43m0n1z3r) [![Email](https://img.shields.io/badge/Email-danilomerdegia62@gmail.com-FF2A6D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danilomerdegia62@gmail.com)
+
+</div>
+
+<details id="secret-stage">
+<summary>🕹️ <b>SECRET STAGE · DAEMON ARCADE</b> — <b>▶ PLAY THE REAL GAME</b> (insert coin)</summary>
+
+<div align="center">
+  <a href="https://d43m0n1z3r.github.io/d43m0n1z3r/"><img src="assets/secret-stage.svg" alt="Animated pixel-art preview of Daemon Arcade: the daemon mascot fires lasers at three rows of pixel invaders while a 1UP score and high score sit at the top. Click to play the real game." width="100%" /></a>
+  <br/><br/>
+  <a href="https://d43m0n1z3r.github.io/d43m0n1z3r/"><img src="https://img.shields.io/badge/▶_PLAY_DAEMON_ARCADE-FF2A6D?style=for-the-badge&logo=html5&logoColor=white" alt="Play Daemon Arcade" /></a>
+  &nbsp;
+  <a href="https://github.com/d43m0n1z3r/d43m0n1z3r/blob/main/index.html"><img src="https://img.shields.io/badge/Source-index.html-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View the game source" /></a>
+</div>
+
+**Not a screenshot. A real game.** That preview is an animated SVG, but the button above opens **Daemon Arcade** — a fully playable HTML5 canvas mini-game written for this page in one self-contained file. No libraries, no tracking, no network calls: it runs 100% in your browser and your high score stays on your device.
+
+| Action | Keyboard | Touch / Mouse |
 |---|---|---|
-| `bconn` | linux desktop · bluetooth · python | 🟢 shipped |
-| `*redacted*` | game tooling experiments | 🟡 incubating |
-| `*redacted*` | security research notes | 🔒 classified |
-| `*redacted*` | web/app side quests | 🟣 planned |
+| Start · retry | `Space` / `Enter` | tap screen or **PRESS START** |
+| Move | `←` `→` or `A` `D` | hold **◀** / **▶** |
+| Fire | hold `Space` | hold **FIRE** or hold the screen |
+| Pause | `P` / `Esc` | **PAUSE** button |
+| Mute | `M` | **SOUND** button |
+| Cheat | <kbd>↑</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> <kbd>←</kbd> <kbd>→</kbd> <kbd>B</kbd> <kbd>A</kbd> | rapid fire + extra life |
 
-> New ops are deployed quietly. Watch this space or follow
-> [@d43m0n1z3r](https://x.com/d43m0n1z3r) for drops.
+**[▶ Press start — open Daemon Arcade](https://d43m0n1z3r.github.io/d43m0n1z3r/)** · [View source](https://github.com/d43m0n1z3r/d43m0n1z3r/blob/main/index.html) · [Profile README](https://github.com/d43m0n1z3r)
 
-</details>
-
----
-
-### 🐍 `d43m0n1z3r@ops:~$ tail -f /var/log/contributions.log`
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/th3d43m0n1z3r/th3d43m0n1z3r/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
-
----
-
-### 🕹️ `d43m0n1z3r@ops:~$ ./insert_coin.sh`
+**One coin. Three endings. Pick a path** — every branch is a real link into the arcade.
 
 <details>
-<summary><b>🎮 EASTER EGG</b> — scan to unlock</summary>
+<summary>🟣 <b>PATH A · PLAY AS THE DAEMON</b> — the night-shift guardian</summary>
 
-<div align="center">
+You keep the machines alive after everyone logs off. A daemon isn't a job title; it's a promise that the thing you built will still be running tomorrow morning.
 
-<p style="color: #00E5FF;">🔓 Scan the QR code to reveal the secret</p>
+- **Special move:** turns `org.bluez.Error.Failed` into a fix command before the user notices.
+- **Weakness:** cannot resist a systemd unit with `Restart=` configured.
+- **Ending:** the sun comes up, the tray icon is still there, and nobody had to reboot.
 
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://github.com/th3d43m0n1z3r&color=00E5FF&bgcolor=0d1117" alt="QR Code" />
-
-<p style="color: #8B949E;">Links to: <a href="https://github.com/th3d43m0n1z3r" style="color: #00E5FF;">@th3d43m0n1z3r</a> (main account)</p>
-
-</div>
-
-You found the easter egg. +1 daemon energy.
-The real treasure: [main account @th3d43m0n1z3r](https://github.com/th3d43m0n1z3r) has the full professional arsenal.
+[▶ Replay stage 01 · bconn](#stage-bconn)
 
 </details>
 
 <details>
-<summary><b>🔐 CLASSIFIED</b> — do not distribute</summary>
+<summary>🦅 <b>PATH B · PLAY AS KESTREL</b> — speedrun the local fleet</summary>
 
-```
-TODO(d43m0n1z3r): this section self-destructs in 5... 4... 3...
-just kidding. it's a README. nothing here is classified.
+You see every model on the machine — VRAM, disk, fit, speed — before you load a single weight. Your fit calculator is your sword; `free-all` is your panic button.
 
-but if you're reading this, you have clearance level: cool.
-```
+- **Special move:** `kestrel fit` before the fans even spin up.
+- **Weakness:** will absolutely reorganize your GGUF folder just to know what's inside.
+- **Ending:** 7.4 MB binary, 243 passing tests, zero surprise daemons.
+
+[▶ Replay stage 02 · kestrel](#stage-kestrel)
 
 </details>
 
----
+<details>
+<summary>🌐 <b>PATH C · WARP TO PLAYER 2</b> — swap the terminal for the browser</summary>
 
-### 📡 `d43m0n1z3r@ops:~$ ./uplink.sh --all-channels`
+The arcade has a second cabinet, and it runs in a browser tab. In-browser ML background removal, image-to-text portraits, and a Unix shell written in C — all on **@th3d43m0n1z3r**.
 
-<div align="center">
+- **Special move:** `isol8`, `klip`, `textura` and `basic-unix-shell`.
+- **Weakness:** 100% client-side, so your photos never leave the device.
+- **Ending:** the web side of the arcade.
 
-[![X / Twitter](https://img.shields.io/badge/X-@d43m0n1z3r-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/d43m0n1z3r)
-[![Portfolio](https://img.shields.io/badge/Portfolio-danilome.vercel.app-00E5FF?style=for-the-badge&logo=vercel&logoColor=white)](https://danilome.vercel.app)
-[![Main Account](https://img.shields.io/badge/Main_Account-@th3d43m0n1z3r-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/th3d43m0n1z3r)
-[![Email](https://img.shields.io/badge/Email-danilomerdegia62@gmail.com-FF2A6D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danilomerdegia62@gmail.com)
+**[▶ Continue to @th3d43m0n1z3r](https://github.com/th3d43m0n1z3r)** · [▶ Back to stage 03 · sethop](#stage-sethop) · [🎮 Play Daemon Arcade](https://d43m0n1z3r.github.io/d43m0n1z3r/)
 
-</div>
+</details>
+
+<details>
+<summary>🎁 <b>CHEAT CODE</b> — <kbd>↑</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> <kbd>←</kbd> <kbd>→</kbd> <kbd>B</kbd> <kbd>A</kbd></summary>
+
+**CHEAT ACTIVATED.** Rapid fire + an extra life in the [real game](https://d43m0n1z3r.github.io/d43m0n1z3r/), plus every cheat code below.
+
+| Cheat | Effect | Where it goes |
+|---|---|---|
+| `↑ ↑ ↓ ↓ ← → ← → B A` | Rapid fire + an extra life (try it while playing) | [▶ Play Daemon Arcade](https://d43m0n1z3r.github.io/d43m0n1z3r/) |
+| `bconn doctor` | Prints the fix, not the error code | [Stage 01](#stage-bconn) |
+| `kestrel fit` | Answers "will it fit?" before you download 40 GB | [Stage 02](#stage-kestrel) |
+| `sethop --account` | Skips routing when you just want the dashboard | [Stage 03](#stage-sethop) |
+
+</details>
+
+<details>
+<summary>🏆 <b>HIGH SCORES</b> — click to see who won</summary>
+
+| Rank | Player | Score | Run |
+|---:|---|---:|---|
+| 1 | `daemon` | 999,999 | 6+ years in code, 3 solo, still shipping |
+| 2 | `kestrel` | 243,000 | 243 tests passing |
+| 3 | `you` | 000,042 | your move — the real high score is saved in your browser |
+
+**[▶ Beat the daemon — play Daemon Arcade](https://d43m0n1z3r.github.io/d43m0n1z3r/)**
+
+</details>
+
+<br/>
+
+**[▶ Play Daemon Arcade](https://d43m0n1z3r.github.io/d43m0n1z3r/)** · **[↺ Play again](#player-1)** · **[🎮 Stage select](#stage-select)**
+
+</details>
 
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=d43m0n1z3r&color=00e5ff&style=flat-square&label=OPS+VISITORS&icon=gnubash" alt="Visitor Counter" />
-</div>
-
-<div align="center">
-  <sub>⚡ built by the daemon · <a href="https://github.com/th3d43m0n1z3r">th3d43m0n1z3r</a> · <a href="https://danilome.vercel.app">danilome.vercel.app</a></sub>
+  <sub>⚡ built by Danilo Merdegia Jr. · <a href="https://github.com/th3d43m0n1z3r">th3d43m0n1z3r</a> · <a href="https://danilome.vercel.app">danilome.vercel.app</a> · the daemon doesn't sleep, it queues.</sub>
 </div>
