@@ -5,8 +5,6 @@
 </div>
 
 <div id="player-1" align="center">
-<img src="assets/boot.svg" alt="Animated CRT boot screen: whoami Danilo Merdegia Jr., alias d43m0n1z3r, 6+ years in code and 3 years solo, Kali Linux + WSL2, full-stack / UI-UX / Linux / AI, online and shipping tools." width="100%" />
-<br/><br/>
 <a href="https://d43m0n1z3r.github.io/d43m0n1z3r/"><img src="https://img.shields.io/badge/▶_PLAY_DAEMON_ARCADE-FF2A6D?style=for-the-badge&logo=html5&logoColor=white" alt="Play Daemon Arcade — the playable HTML5 game" /></a> &nbsp; <a href="https://d43m0n1z3r.github.io/d43m0n1z3r/"><img src="https://img.shields.io/badge/insert_coin-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Insert coin" /></a>
 </div>
 
